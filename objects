@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>predifined objects</title>
+    </head>
+    <body>
+        <h1>javascript predifined objects</h1>
+        <button onclick="showOutput">click meee</button><br>
+        <script>
+            var name="Javascript";
+            document.write(" original string:"+name+"<br>");
+            document.write(" length:"+name.length+"<br>");
+            document.write(" upper case:"+name.toUpperCase()+"<br>");
+            document.write(" lower case:"+name.toLowerCase()+"<br>");
+            //math object
+            document.write("Square Root of 25:"+Math.sqrt(25)+"<br>");
+            document.write("Maximum of(10,20,30):"+Math.max(10,20,30)+"<br>");
+            document.write("Minimum of(10,20,30):"+Math.min(10,20,30)+"<br>");
+            function showOutput(){
+                window.alert("This is an alter using window object");
+            }
+            document.write("This text is written using document object..");
+        </script>
+    </body>
+</html>

@@ -1,0 +1,28 @@
+<html>
+    <head> LOOPS </head>
+</html>
+<script>
+    var a=parseInt(prompt("ENTER LAST NUMBER"));
+
+    document.write("<br>FOR LOOP:<br>");
+    for(var i=1;i<=a;i++){
+        document.write(i +" ");
+    }
+    document.write("<br><br>");
+
+    document.write("WHILE LOOP:<br>");
+    var j=1;
+    while(j<=a){
+        document.write(j+" ");
+        j++;
+    }
+    document.write("<br><br>");
+    document.write("DO WHILE LOOP:<br>");
+    var k=1;
+    do{
+        document.write(k+ " ");
+        k++;
+    }while(k<=a);
+</script>
+</body>
+</html>
